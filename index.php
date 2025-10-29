@@ -38,6 +38,7 @@ if ($url !== '') {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="logo_kemenag.png">
 <title>QR Code Generator - Kemenag Style</title>
 <style>
 :root {
